@@ -1,0 +1,14 @@
+                    Internet
+                       |
+                 [ISP Gateway]
+                       |
+                    [Router]
+                       |
+                  [Switch]
+             ________|________
+            |        |        |
+         Desktop   Server    AP
+                    |
+              Docker Host
+              /    |    \
+           Media  Web   Other
