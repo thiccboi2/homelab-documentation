@@ -7,8 +7,8 @@
                   [Switch]
              ________|________
             |        |        |
-         Desktop   Server    AP
-                    |
-              Docker Host
+         Desktop   Server    [Switch]
+                    |         /|\
+              Docker Host    Consoles
               /    |    \
-           Media  Web   Other
+           Media  VPN   Home Assistant
